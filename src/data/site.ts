@@ -3,7 +3,7 @@ export const site = {
   wordmark: 'Apollo Twelve',
   title: 'Apollo Twelve LLC | Lifestyle Brands, Consulting & Community Initiatives',
   description:
-    'Apollo Twelve LLC is the parent company behind Vulcira, Golden Days, Apollo Twelve Consulting, and The Chain Reaction Project — lifestyle brands, business advisory, and nonprofit fundraising for schools and communities.',
+    'Apollo Twelve LLC is the parent company behind VULCIRA, Golden Days, Apollo Twelve Consulting, and The Chain Reaction Project — Japanese fashion and apparel, vintage brands, business advisory, and nonprofit fundraising.',
   url: 'https://apollotwelve.org',
   ogImage: '/images/og-apollo.svg',
   social: {
@@ -11,7 +11,7 @@ export const site = {
     instagram: 'https://instagram.com/apollo12',
   },
   parentCompany: 'Apollo Twelve LLC',
-  commercialGroup: ['Vulcira', 'Golden Days LLC', 'Apollo Twelve Consulting'],
+  commercialGroup: ['VULCIRA', 'Golden Days LLC', 'Apollo Twelve Consulting'],
   initiative: 'The Chain Reaction Project',
   footerDescription:
     'Apollo Twelve LLC is the parent company. Each venture and initiative operates independently with its own brand, team, and goals.',
@@ -31,7 +31,7 @@ export const navigation = [
 
 export const inquiryOptions = [
   'Apollo Twelve LLC',
-  'Vulcira',
+  'VULCIRA',
   'Golden Days LLC',
   'Apollo Twelve Consulting',
   'The Chain Reaction Project',

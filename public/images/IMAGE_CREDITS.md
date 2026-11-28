@@ -14,11 +14,11 @@ Images used on this site are from royalty-free sources (Unsplash License / Pexel
 
 | File | Description |
 |------|-------------|
-| `ventures/vulcira.jpg` | Lifestyle brand editorial composition |
-| `ventures/vulcira-cosmetics.jpg` | Vulcira cosmetics and skincare editorial |
-| `ventures/vulcira-fashion.jpg` | Vulcira apparel and fashion editorial |
-| `ventures/vulcira-lifestyle.jpg` | Vulcira lifestyle accessories editorial |
-| `ventures/vulcira-retail.jpg` | Vulcira retail display editorial |
+| `ventures/vulcira.jpg` | VULCIRA Japanese fashion editorial composition |
+| `ventures/vulcira-cosmetics.jpg` | Legacy placeholder (unused on VULCIRA page) |
+| `ventures/vulcira-fashion.jpg` | VULCIRA apparel and fashion editorial |
+| `ventures/vulcira-lifestyle.jpg` | VULCIRA lifestyle and streetwear editorial |
+| `ventures/vulcira-retail.jpg` | VULCIRA retail presentation editorial |
 | `ventures/golden-days-vintage.jpg` | Golden Days vintage fashion editorial |
 | `ventures/golden-days-fashion.jpg` | Golden Days retro-inspired fashion |
 | `ventures/golden-days-craft.jpg` | Golden Days vintage craft and collectibles |

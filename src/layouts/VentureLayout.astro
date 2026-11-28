@@ -2,6 +2,7 @@
 import BaseLayout from './BaseLayout.astro';
 import Button from '../components/ui/Button.astro';
 import SectionLabel from '../components/ui/SectionLabel.astro';
+import { site } from '../data/site';
 import type { VenturePage } from '../data/venture-pages';
 
 interface Props {
@@ -9,12 +10,77 @@ interface Props {
 }
 
 const { venture } = Astro.props;
+
+const pageTitle = venture.metaTitle ?? `${venture.name} — Apollo Twelve`;
+const pageDescription = venture.metaDescription ?? venture.intro;
+const pageUrl = new URL(venture.pagePath, site.url).href;
+const websiteHost = venture.websiteUrl
+  ? new URL(venture.websiteUrl).hostname.replace(/^www\./, '')
+  : null;
+
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Organization',
+      '@id': `${site.url}/#organization`,
+      name: site.parentCompany,
+      url: site.url,
+      subOrganization: {
+        '@id': `${pageUrl}#organization`,
+      },
+    },
+    {
+      '@type': 'Organization',
+      '@id': `${pageUrl}#organization`,
+      name: venture.name,
+      url: venture.websiteUrl ?? pageUrl,
+      description: pageDescription,
+      ...(venture.email ? { email: venture.email } : {}),
+      ...(venture.industry ? { knowsAbout: venture.industry } : {}),
+      parentOrganization: {
+        '@id': `${site.url}/#organization`,
+        name: site.parentCompany,
+      },
+      ...(venture.location
+        ? {
+            address: {
+              '@type': 'PostalAddress',
+              addressLocality: 'Honolulu',
+              addressRegion: 'HI',
+              addressCountry: 'US',
+            },
+          }
+        : {}),
+      areaServed: {
+        '@type': 'Country',
+        name: 'United States',
+      },
+    },
+    {
+      '@type': 'WebPage',
+      '@id': `${pageUrl}#webpage`,
+      url: pageUrl,
+      name: pageTitle,
+      description: pageDescription,
+      isPartOf: {
+        '@type': 'WebSite',
+        name: site.name,
+        url: site.url,
+      },
+      about: {
+        '@id': `${pageUrl}#organization`,
+      },
+    },
+  ],
+};
 ---
 
-<BaseLayout
-  title={`${venture.name} — Apollo Twelve`}
-  description={venture.intro}
->
+<BaseLayout title={pageTitle} description={pageDescription}>
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
+  </Fragment>
+
   <article>
     <section class="border-b hairline pt-28 md:pt-36">
       <div class="content-wrap-wide section-pad !pt-0">
@@ -30,8 +96,41 @@ const { venture } = Astro.props;
             <p class="mt-8 text-[1.0625rem] leading-[1.8] text-[var(--color-ink-muted)] md:text-[1.125rem]">
               {venture.intro}
             </p>
-            <div class="mt-10">
-              <Button href="/#contact" variant="secondary">Get in Touch</Button>
+            {
+              venture.location || venture.industry ? (
+                <dl class="mt-6 flex flex-wrap gap-x-8 gap-y-2 font-sans text-[0.75rem] tracking-[0.06em] uppercase text-[var(--color-ink-faint)]">
+                  {venture.industry ? (
+                    <div>
+                      <dt class="sr-only">Industry</dt>
+                      <dd>{venture.industry}</dd>
+                    </div>
+                  ) : null}
+                  {venture.location ? (
+                    <div>
+                      <dt class="sr-only">Location</dt>
+                      <dd>{venture.location}</dd>
+                    </div>
+                  ) : null}
+                </dl>
+              ) : null
+            }
+            <div class="mt-10 flex flex-wrap items-center gap-6">
+              {
+                venture.websiteUrl ? (
+                  <Button href={venture.websiteUrl} variant="primary" external>
+                    Visit {venture.name}
+                  </Button>
+                ) : null
+              }
+              {
+                venture.email ? (
+                  <Button href={`mailto:${venture.email}`} variant="secondary">
+                    {venture.email}
+                  </Button>
+                ) : (
+                  <Button href="/#contact" variant="secondary">Get in Touch</Button>
+                )
+              }
             </div>
           </div>
 
@@ -137,8 +236,24 @@ const { venture } = Astro.props;
         <div class="mx-auto max-w-2xl text-center">
           <h2 class="font-serif text-[clamp(1.75rem,4vw,2.5rem)] text-[var(--color-ink)]">{venture.cta.heading}</h2>
           <p class="mt-6 text-[1.0625rem] leading-[1.8] text-[var(--color-ink-muted)]">{venture.cta.body}</p>
-          <div class="mt-10 flex justify-center">
-            <Button href="/#contact" variant="primary">Contact Apollo Twelve</Button>
+          <div class="mt-10 flex flex-wrap items-center justify-center gap-6">
+            {
+              venture.websiteUrl ? (
+                <Button href={venture.websiteUrl} variant="primary" external>
+                  Visit {websiteHost}
+                </Button>
+              ) : null
+            }
+            {
+              venture.email ? (
+                <Button href={`mailto:${venture.email}`} variant="secondary">
+                  Email {venture.name}
+                </Button>
+              ) : null
+            }
+            <Button href="/#contact" variant={venture.websiteUrl ? 'secondary' : 'primary'}>
+              Contact Apollo Twelve
+            </Button>
           </div>
         </div>
       </div>

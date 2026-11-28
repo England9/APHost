@@ -58,5 +58,5 @@ worker/           Cloudflare Worker for contact form API
 ## Organizational structure
 
 - **Apollo** is the central public-facing website and brand platform.
-- **Apollo Twelve LLC** is the parent company associated with Vulcira and Golden Days.
+- **Apollo Twelve LLC** is the parent company associated with VULCIRA, Golden Days, and related ventures.
 - **The Chain Reaction Project** is a separate nonprofit entity founded by the same founder.

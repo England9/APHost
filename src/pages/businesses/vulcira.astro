@@ -1,0 +1,12 @@
+---
+import VentureLayout from '../../layouts/VentureLayout.astro';
+import { getVenturePage } from '../../data/venture-pages';
+
+const venture = getVenturePage('vulcira');
+
+if (!venture) {
+  throw new Error('VULCIRA venture page data is missing.');
+}
+---
+
+<VentureLayout venture={venture} />
