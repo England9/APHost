@@ -17,8 +17,8 @@ export const site = {
     'Apollo Twelve LLC is the parent company. Each venture and initiative operates independently with its own brand, team, and goals.',
   turnstileSiteKey: '0x4AAAAAAEDdw0x1UReVe9jG',
   founder: {
-    name: 'England',
-    displayName: 'England',
+    name: 'Joseph',
+    displayName: 'Joseph',
     title: 'Founder',
   },
 } as const;

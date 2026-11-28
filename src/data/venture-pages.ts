@@ -126,7 +126,7 @@ export const venturePages: VenturePage[] = [
     intro:
       'Golden Days LLC is a fashion and consumer goods company under Apollo Twelve LLC. We design and sell vintage-inspired clothing, curated apparel, and nostalgia-themed products for customers who want style with a connection to American culture from the 1960s through the 1990s.',
     image: '/images/ventures/golden-days.jpg',
-    imageAlt: 'Golden Days vintage fashion brand',
+    imageAlt: 'Golden Days beach shoreline at golden hour',
     focusAreas: [
       {
         title: 'Vintage-Inspired Fashion',
@@ -150,7 +150,7 @@ export const venturePages: VenturePage[] = [
         body:
           'Golden Days does not copy trends from a mood board. Our designs reference specific eras, fabrics, and silhouettes that aged well. The goal is clothing and products that feel familiar without looking like a costume.',
         image: '/images/ventures/golden-days-vintage.jpg',
-        imageAlt: 'Golden Days vintage clothing collection',
+        imageAlt: 'Coastal beach waves under open sky',
       },
       {
         heading: 'Products with a clear audience',
@@ -162,19 +162,19 @@ export const venturePages: VenturePage[] = [
         body:
           'Golden Days LLC is structured to operate long term. We release collections on a seasonal schedule, build repeat customers, and invest in product quality so items hold up to regular wear.',
         image: '/images/ventures/golden-days-fashion.jpg',
-        imageAlt: 'Golden Days retro-inspired fashion editorial',
+        imageAlt: 'Quiet shoreline with soft sand and surf',
       },
     ],
     gallery: [
       {
         src: '/images/ventures/golden-days-craft.jpg',
-        alt: 'Golden Days vintage craft and nostalgia products',
-        caption: 'Nostalgia products',
+        alt: 'Sunlit beach chairs along the sand',
+        caption: 'Coastal days',
       },
       {
         src: '/images/ventures/golden-days-summer.jpg',
-        alt: 'Golden Days summer nostalgia editorial',
-        caption: 'Seasonal collections',
+        alt: 'Tropical beach shoreline in bright daylight',
+        caption: 'Summer light',
       },
     ],
     cta: {
@@ -258,7 +258,7 @@ export const venturePages: VenturePage[] = [
     intro:
       'Apollo Twelve Consulting is the advisory practice of Apollo Twelve LLC. We help founders and brand owners with strategy, positioning, operations, and growth planning. Our team has built and run the same types of businesses we advise: consumer brands, retail operations, and nonprofit programs.',
     image: '/images/ventures/apollo-consulting-whiteboard.jpg',
-    imageAlt: 'Apollo Twelve Consulting strategy whiteboard with business data',
+    imageAlt: 'Modern commercial building facade',
     focusAreas: [
       {
         title: 'Brand Strategy',
@@ -282,7 +282,7 @@ export const venturePages: VenturePage[] = [
         body:
           'Apollo Twelve Consulting is staffed by people who have built brands, managed P&Ls, and handled the day-to-day work of running a company. Our recommendations are grounded in what we have done ourselves, not textbook frameworks alone.',
         image: '/images/ventures/apollo-consulting-business.jpg',
-        imageAlt: 'Business analytics dashboard and consulting workspace',
+        imageAlt: 'Contemporary architecture and building exterior',
       },
       {
         heading: 'Selective client engagements',
@@ -294,19 +294,19 @@ export const venturePages: VenturePage[] = [
         body:
           'We do not deliver a report and walk away. Apollo Twelve Consulting stays involved through implementation: helping clients hire, set up systems, launch products, and adjust plans based on real results.',
         image: '/images/ventures/apollo-consulting-operations.jpg',
-        imageAlt: 'Business operations planning documents and growth reports',
+        imageAlt: 'High-rise building exterior against open sky',
       },
     ],
     gallery: [
       {
         src: '/images/ventures/apollo-consulting-strategy.jpg',
-        alt: 'Strategy whiteboard with charts and planning notes',
-        caption: 'Strategy planning',
+        alt: 'Glass office building reflecting the sky',
+        caption: 'Built for the long term',
       },
       {
         src: '/images/ventures/apollo-consulting-metrics.jpg',
-        alt: 'Business KPI metrics and performance reports',
-        caption: 'Performance tracking',
+        alt: 'Urban commercial buildings in daylight',
+        caption: 'Operating presence',
       },
     ],
     cta: {
