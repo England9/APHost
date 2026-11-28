@@ -20,7 +20,7 @@ export const termsSections: LegalSection[] = [
     id: 'site-purpose',
     title: 'Purpose of the Site',
     paragraphs: [
-      'The Site provides general information about Apollo, Vulcira, Golden Days, The Chain Reaction Project, and related ventures associated with Apollo Twelve LLC. The Site is for informational purposes unless we expressly state otherwise in writing.',
+      'The Site provides general information about Apollo, VULCIRA, Golden Days, The Chain Reaction Project, and related ventures associated with Apollo Twelve LLC. The Site is for informational purposes unless we expressly state otherwise in writing.',
       'Nothing on the Site constitutes legal, financial, investment, tax, or professional advice. You should consult qualified professionals before making decisions based on Site content.',
     ],
   },

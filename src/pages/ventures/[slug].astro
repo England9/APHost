@@ -1,9 +1,9 @@
 ---
 import VentureLayout from '../../layouts/VentureLayout.astro';
-import { venturePages } from '../../data/venture-pages';
+import { getVenturePagesByPathPrefix } from '../../data/venture-pages';
 
 export function getStaticPaths() {
-  return venturePages.map((venture) => ({
+  return getVenturePagesByPathPrefix('/ventures/').map((venture) => ({
     params: { slug: venture.slug },
     props: { venture },
   }));

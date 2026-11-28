@@ -18,13 +18,21 @@ export interface VentureSection {
 
 export interface VenturePage {
   slug: string;
+  /** Public URL path for this venture page (e.g. /ventures/… or /businesses/…). */
+  pagePath: string;
   name: string;
   eyebrow: string;
   title: string;
   tagline: string;
   intro: string;
+  metaTitle?: string;
+  metaDescription?: string;
   image: string;
   imageAlt: string;
+  websiteUrl?: string | null;
+  email?: string | null;
+  industry?: string;
+  location?: string;
   focusAreas: VentureFocus[];
   sections: VentureSection[];
   gallery: VentureGalleryImage[];
@@ -37,71 +45,80 @@ export interface VenturePage {
 export const venturePages: VenturePage[] = [
   {
     slug: 'vulcira',
-    name: 'Vulcira',
-    eyebrow: 'Lifestyle Brand',
-    title: 'Vulcira: cosmetics, fashion, and lifestyle products.',
-    tagline: 'A lifestyle brand built on product quality.',
+    pagePath: '/businesses/vulcira',
+    name: 'VULCIRA',
+    eyebrow: 'Fashion & Apparel',
+    title: 'VULCIRA: Japanese fashion and apparel, made accessible.',
+    tagline: 'Global Fashion. Made Accessible.',
     intro:
-      'Vulcira is a lifestyle brand under Apollo Twelve LLC. We sell cosmetics, skincare, fragrance, and fashion for customers who care about ingredients, fit, and design. Vulcira products are sold direct-to-consumer and through select retail partners.',
+      'VULCIRA is an independent fashion and apparel business operating under Apollo Twelve LLC, based in Honolulu, Hawaii. The company focuses on connecting Japanese fashion with the American market through international apparel sourcing, curated clothing collections, and accessible pricing.',
+    metaTitle: 'VULCIRA – Japanese Fashion & Apparel | Apollo Twelve LLC',
+    metaDescription:
+      'VULCIRA is a Honolulu-based apparel business focused on Japanese fashion, vintage clothing, denim, streetwear and accessible international fashion.',
     image: '/images/ventures/vulcira.jpg',
-    imageAlt: 'Vulcira lifestyle brand cosmetics and fashion',
+    imageAlt: 'VULCIRA Japanese fashion and apparel — Hawaii fashion company editorial',
+    websiteUrl: 'https://vulcira.com',
+    email: 'vulcira@gmail.com',
+    industry: 'Fashion & Apparel',
+    location: 'Honolulu, Hawaii, USA',
     focusAreas: [
       {
-        title: 'Cosmetics & Skincare',
+        title: 'Japanese Fashion & Streetwear',
         description:
-          'Vulcira develops skincare, makeup, and fragrance lines with clean formulations and packaging designed for daily use. Products are tested for quality and consistency before release.',
+          'VULCIRA connects Japanese fashion with customers in the USA — from affordable Japanese streetwear and contemporary pieces to distinctive garments by established and emerging Japanese fashion brands, including made-in-Japan clothing.',
       },
       {
-        title: 'Fashion & Apparel',
+        title: 'Vintage, Denim & Archive',
         description:
-          'Vulcira apparel includes wardrobe essentials, accessories, and seasonal collections built around versatile fits and durable fabrics. We focus on pieces customers keep, not one-season trends.',
+          'The company specializes in Japanese vintage clothing and archival fashion, including Japanese denim, selvedge denim, workwear, sukajan jackets, and vintage Japanese apparel from the 1980s and 1990s.',
       },
       {
-        title: 'Brand & Retail',
+        title: 'International Apparel Sourcing',
         description:
-          'Vulcira builds brand awareness through editorial content, partnerships, and retail experiences. We are expanding into new product categories and distribution channels as the brand grows.',
+          'As an independent fashion retailer based in Honolulu, VULCIRA develops relationships with Japanese clothing manufacturers, domestic wholesalers, vintage suppliers, and independent brands through careful Japanese fashion imports and international apparel sourcing.',
       },
     ],
     sections: [
       {
-        heading: 'Products customers use every day',
+        heading: 'Connecting Japanese fashion with the American market',
         body:
-          'Vulcira makes products people reach for in the morning and wear throughout the week. That includes skincare routines, color cosmetics, fragrance, and apparel. Every product line is developed with a consistent aesthetic and quality standard across the brand.',
-        image: '/images/ventures/vulcira-cosmetics.jpg',
-        imageAlt: 'Vulcira cosmetics and skincare product line',
-      },
-      {
-        heading: 'Quality standards across every category',
-        body:
-          'We source ingredients and materials from suppliers who meet our specifications. Manufacturing partners are audited for consistency and safety. Vulcira products are priced to reflect the quality of what goes into them.',
-      },
-      {
-        heading: 'A brand built to grow',
-        body:
-          'Vulcira is an operating brand, not a one-off collection. We are adding product categories, retail partnerships, and geographic reach on a planned timeline. Growth is deliberate so the brand stays coherent as it scales.',
+          'VULCIRA is built around the belief that distinctive design, quality craftsmanship, and individual expression should not come at an unreasonable price. Through curated clothing collections and international fashion e-commerce, the company aims to make Japanese designer clothing and other international fashion more accessible.',
         image: '/images/ventures/vulcira-fashion.jpg',
-        imageAlt: 'Vulcira fashion and apparel collection',
+        imageAlt: 'VULCIRA curated Japanese fashion and apparel collection',
+      },
+      {
+        heading: 'Curated apparel with room to grow',
+        body:
+          'Sourcing interests include authentic Japanese-made clothing, vintage denim jackets, selvedge denim, retro streetwear, deadstock apparel, and curated vintage clothing. VULCIRA is structured to expand into contemporary fashion, original apparel, and additional international markets as the business develops — and is not limited to secondhand clothing alone.',
+      },
+      {
+        heading: 'A Honolulu apparel business under Apollo Twelve LLC',
+        body:
+          'Based in Honolulu, Hawaii, VULCIRA operates as a Hawaii fashion company within the Apollo Twelve LLC portfolio. Visit vulcira.com for the brand experience, or contact the team for wholesale, partnership, and press inquiries.',
+        image: '/images/ventures/vulcira-retail.jpg',
+        imageAlt: 'VULCIRA international fashion retail presentation',
       },
     ],
     gallery: [
       {
         src: '/images/ventures/vulcira-lifestyle.jpg',
-        alt: 'Vulcira lifestyle accessories and product styling',
-        caption: 'Lifestyle products',
+        alt: 'VULCIRA Japanese streetwear and lifestyle apparel styling',
+        caption: 'Streetwear & styling',
       },
       {
-        src: '/images/ventures/vulcira-retail.jpg',
-        alt: 'Vulcira retail display with cosmetics and fashion',
-        caption: 'Retail partnerships',
+        src: '/images/ventures/vulcira-fashion.jpg',
+        alt: 'VULCIRA Japanese denim and designer clothing editorial',
+        caption: 'Denim & designer apparel',
       },
     ],
     cta: {
-      heading: 'Work with Vulcira',
-      body: 'For wholesale, retail partnerships, press inquiries, or collaboration opportunities, contact Apollo Twelve LLC through our contact form.',
+      heading: 'Visit VULCIRA',
+      body: 'Explore VULCIRA at vulcira.com, or email vulcira@gmail.com for wholesale, partnerships, and press. You can also reach Apollo Twelve LLC through our contact form.',
     },
   },
   {
     slug: 'golden-days',
+    pagePath: '/ventures/golden-days',
     name: 'Golden Days LLC',
     eyebrow: 'Vintage Fashion',
     title: 'Golden Days LLC: vintage fashion and nostalgia-driven products.',
@@ -109,7 +126,7 @@ export const venturePages: VenturePage[] = [
     intro:
       'Golden Days LLC is a fashion and consumer goods company under Apollo Twelve LLC. We design and sell vintage-inspired clothing, curated apparel, and nostalgia-themed products for customers who want style with a connection to American culture from the 1960s through the 1990s.',
     image: '/images/ventures/golden-days.jpg',
-    imageAlt: 'Golden Days vintage fashion brand',
+    imageAlt: 'Golden Days beach shoreline at golden hour',
     focusAreas: [
       {
         title: 'Vintage-Inspired Fashion',
@@ -133,7 +150,7 @@ export const venturePages: VenturePage[] = [
         body:
           'Golden Days does not copy trends from a mood board. Our designs reference specific eras, fabrics, and silhouettes that aged well. The goal is clothing and products that feel familiar without looking like a costume.',
         image: '/images/ventures/golden-days-vintage.jpg',
-        imageAlt: 'Golden Days vintage clothing collection',
+        imageAlt: 'Coastal beach waves under open sky',
       },
       {
         heading: 'Products with a clear audience',
@@ -145,19 +162,19 @@ export const venturePages: VenturePage[] = [
         body:
           'Golden Days LLC is structured to operate long term. We release collections on a seasonal schedule, build repeat customers, and invest in product quality so items hold up to regular wear.',
         image: '/images/ventures/golden-days-fashion.jpg',
-        imageAlt: 'Golden Days retro-inspired fashion editorial',
+        imageAlt: 'Quiet shoreline with soft sand and surf',
       },
     ],
     gallery: [
       {
         src: '/images/ventures/golden-days-craft.jpg',
-        alt: 'Golden Days vintage craft and nostalgia products',
-        caption: 'Nostalgia products',
+        alt: 'Sunlit beach chairs along the sand',
+        caption: 'Coastal days',
       },
       {
         src: '/images/ventures/golden-days-summer.jpg',
-        alt: 'Golden Days summer nostalgia editorial',
-        caption: 'Seasonal collections',
+        alt: 'Tropical beach shoreline in bright daylight',
+        caption: 'Summer light',
       },
     ],
     cta: {
@@ -167,6 +184,7 @@ export const venturePages: VenturePage[] = [
   },
   {
     slug: 'chain-reaction-project',
+    pagePath: '/ventures/chain-reaction-project',
     name: 'The Chain Reaction Project',
     eyebrow: 'Nonprofit',
     title: 'The Chain Reaction Project: fundraising for schools and communities.',
@@ -232,6 +250,7 @@ export const venturePages: VenturePage[] = [
   },
   {
     slug: 'apollo-twelve-consulting',
+    pagePath: '/ventures/apollo-twelve-consulting',
     name: 'Apollo Twelve Consulting',
     eyebrow: 'Business Advisory',
     title: 'Apollo Twelve Consulting: strategy and operations for growing businesses.',
@@ -239,7 +258,7 @@ export const venturePages: VenturePage[] = [
     intro:
       'Apollo Twelve Consulting is the advisory practice of Apollo Twelve LLC. We help founders and brand owners with strategy, positioning, operations, and growth planning. Our team has built and run the same types of businesses we advise: consumer brands, retail operations, and nonprofit programs.',
     image: '/images/ventures/apollo-consulting-whiteboard.jpg',
-    imageAlt: 'Apollo Twelve Consulting strategy whiteboard with business data',
+    imageAlt: 'Modern commercial building facade',
     focusAreas: [
       {
         title: 'Brand Strategy',
@@ -263,7 +282,7 @@ export const venturePages: VenturePage[] = [
         body:
           'Apollo Twelve Consulting is staffed by people who have built brands, managed P&Ls, and handled the day-to-day work of running a company. Our recommendations are grounded in what we have done ourselves, not textbook frameworks alone.',
         image: '/images/ventures/apollo-consulting-business.jpg',
-        imageAlt: 'Business analytics dashboard and consulting workspace',
+        imageAlt: 'Contemporary architecture and building exterior',
       },
       {
         heading: 'Selective client engagements',
@@ -275,19 +294,19 @@ export const venturePages: VenturePage[] = [
         body:
           'We do not deliver a report and walk away. Apollo Twelve Consulting stays involved through implementation: helping clients hire, set up systems, launch products, and adjust plans based on real results.',
         image: '/images/ventures/apollo-consulting-operations.jpg',
-        imageAlt: 'Business operations planning documents and growth reports',
+        imageAlt: 'High-rise building exterior against open sky',
       },
     ],
     gallery: [
       {
         src: '/images/ventures/apollo-consulting-strategy.jpg',
-        alt: 'Strategy whiteboard with charts and planning notes',
-        caption: 'Strategy planning',
+        alt: 'Glass office building reflecting the sky',
+        caption: 'Built for the long term',
       },
       {
         src: '/images/ventures/apollo-consulting-metrics.jpg',
-        alt: 'Business KPI metrics and performance reports',
-        caption: 'Performance tracking',
+        alt: 'Urban commercial buildings in daylight',
+        caption: 'Operating presence',
       },
     ],
     cta: {
@@ -299,9 +318,13 @@ export const venturePages: VenturePage[] = [
 
 export const ventureNavLinks = venturePages.map((page) => ({
   label: page.name,
-  href: `/ventures/${page.slug}`,
+  href: page.pagePath,
 }));
 
 export function getVenturePage(slug: string) {
   return venturePages.find((page) => page.slug === slug);
+}
+
+export function getVenturePagesByPathPrefix(prefix: string) {
+  return venturePages.filter((page) => page.pagePath.startsWith(prefix));
 }

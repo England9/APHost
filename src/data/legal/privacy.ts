@@ -28,7 +28,7 @@ export const privacySections: LegalSection[] = [
     title: 'How We Use Personal Information',
     paragraphs: ['We use personal information for legitimate business purposes, including:'],
     list: [
-      'Responding to inquiries and providing information about Apollo, Vulcira, Golden Days, The Chain Reaction Project, and related ventures.',
+      'Responding to inquiries and providing information about Apollo, VULCIRA, Golden Days, The Chain Reaction Project, and related ventures.',
       'Operating, maintaining, securing, and improving the Site.',
       'Detecting, preventing, and addressing fraud, abuse, security incidents, and technical issues.',
       'Complying with legal obligations and enforcing our Terms of Use.',
